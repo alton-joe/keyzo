@@ -1,7 +1,7 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://ste-surrounding-costs-assistant.trycloudflare.com/api/:path*" },
-    { "source": "/uploads/:path*", "destination": "https://ste-surrounding-costs-assistant.trycloudflare.com/uploads/:path*" },
+    { "source": "/api/:path*", "destination": "https://adopted-hall-gig-investigator.trycloudflare.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://adopted-hall-gig-investigator.trycloudflare.com/uploads/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
