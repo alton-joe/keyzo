@@ -1,7 +1,7 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://bio-reputation-papua-cleanup.trycloudflare.com/api/:path*" },
-    { "source": "/uploads/:path*", "destination": "https://bio-reputation-papua-cleanup.trycloudflare.com/uploads/:path*" },
+    { "source": "/api/:path*", "destination": "https://lovers-telephony-kitchen-missing.trycloudflare.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://lovers-telephony-kitchen-missing.trycloudflare.com/uploads/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
