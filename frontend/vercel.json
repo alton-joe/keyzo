@@ -1,7 +1,7 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://hiring-trackbacks-series-switch.trycloudflare.com/api/:path*" },
-    { "source": "/uploads/:path*", "destination": "https://hiring-trackbacks-series-switch.trycloudflare.com/uploads/:path*" },
+    { "source": "/api/:path*", "destination": "https://released-brave-assessments-october.trycloudflare.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://released-brave-assessments-october.trycloudflare.com/uploads/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
