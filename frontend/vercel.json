@@ -1,7 +1,7 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://marilyn-sci-leg-meditation.trycloudflare.com/api/:path*" },
-    { "source": "/uploads/:path*", "destination": "https://marilyn-sci-leg-meditation.trycloudflare.com/uploads/:path*" },
+    { "source": "/api/:path*", "destination": "https://acting-imaging-rewards-comments.trycloudflare.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://acting-imaging-rewards-comments.trycloudflare.com/uploads/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
