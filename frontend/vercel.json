@@ -1,7 +1,7 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://ecommerce-pierre-url-axis.trycloudflare.com/api/:path*" },
-    { "source": "/uploads/:path*", "destination": "https://ecommerce-pierre-url-axis.trycloudflare.com/uploads/:path*" },
+    { "source": "/api/:path*", "destination": "https://nail-groundwater-waterproof-rico.trycloudflare.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://nail-groundwater-waterproof-rico.trycloudflare.com/uploads/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
