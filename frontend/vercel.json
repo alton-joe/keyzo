@@ -1,7 +1,7 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://nail-groundwater-waterproof-rico.trycloudflare.com/api/:path*" },
-    { "source": "/uploads/:path*", "destination": "https://nail-groundwater-waterproof-rico.trycloudflare.com/uploads/:path*" },
+    { "source": "/api/:path*", "destination": "https://martin-guardian-fascinating-wyoming.trycloudflare.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://martin-guardian-fascinating-wyoming.trycloudflare.com/uploads/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
