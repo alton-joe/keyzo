@@ -1,7 +1,7 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://tracker-mag-saver-badge.trycloudflare.com/api/:path*" },
-    { "source": "/uploads/:path*", "destination": "https://tracker-mag-saver-badge.trycloudflare.com/uploads/:path*" },
+    { "source": "/api/:path*", "destination": "https://scheduling-sauce-cache-subscribers.trycloudflare.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://scheduling-sauce-cache-subscribers.trycloudflare.com/uploads/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
