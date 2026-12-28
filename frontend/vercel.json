@@ -1,7 +1,7 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://behind-promotions-seas-soul.trycloudflare.com/api/:path*" },
-    { "source": "/uploads/:path*", "destination": "https://behind-promotions-seas-soul.trycloudflare.com/uploads/:path*" },
+    { "source": "/api/:path*", "destination": "https://plenty-departure-railway-silicon.trycloudflare.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://plenty-departure-railway-silicon.trycloudflare.com/uploads/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
