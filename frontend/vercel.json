@@ -1,7 +1,7 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://plenty-departure-railway-silicon.trycloudflare.com/api/:path*" },
-    { "source": "/uploads/:path*", "destination": "https://plenty-departure-railway-silicon.trycloudflare.com/uploads/:path*" },
+    { "source": "/api/:path*", "destination": "https://children-comparable-pure-architects.trycloudflare.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://children-comparable-pure-architects.trycloudflare.com/uploads/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
