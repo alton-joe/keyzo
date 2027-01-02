@@ -1,7 +1,7 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://particular-stocks-adsl-endless.trycloudflare.com/api/:path*" },
-    { "source": "/uploads/:path*", "destination": "https://particular-stocks-adsl-endless.trycloudflare.com/uploads/:path*" },
+    { "source": "/api/:path*", "destination": "https://shame-given-obtaining-models.trycloudflare.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://shame-given-obtaining-models.trycloudflare.com/uploads/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
